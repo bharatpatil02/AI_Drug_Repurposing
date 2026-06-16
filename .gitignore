@@ -1,0 +1,17 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+data/embeddings/*.bin
+data/embeddings/*.model
+
+.idea/
+.vscode/
+
+.env
+
+*.log
+
+.DS_Store

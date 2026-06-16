@@ -1,0 +1,6 @@
+drug,gene,disease
+Aspirin,PTGS1,Arthritis
+Ibuprofen,PTGS2,Inflammation
+Metformin,AMPK,Diabetes
+Atorvastatin,HMGCR,High Cholesterol
+Paracetamol,TNF,Rare Neurological Disease
